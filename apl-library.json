@@ -1,20 +1,20 @@
 {
-  "name": "contentful",
-  "package": "contentful",
-  "version": "1.0.0",
-  "title": "مكتبة contentful — مكتبة contentful للغة APL للغة APL",
-  "description": "مكتبة contentful للغة APL. كلمات عربية للغة APL تلف حزمة contentful.",
-  "entry": "contentful_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "contentful"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "contentful"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-contentful"
+ "name": "contentful",
+ "package": "contentful",
+ "version": "1.0.0",
+ "title": "مكتبة contentful للغة APL",
+ "description": "مكتبة contentful للغة APL. كلمات عربية للغة APL تلف حزمة contentful.",
+ "entry": "contentful_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "contentful"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "contentful"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-contentful"
 }
