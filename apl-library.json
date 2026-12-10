@@ -3,7 +3,7 @@
  "package": "contentful",
  "version": "1.0.0",
  "title": "مكتبة contentful للغة APL",
- "description": "مكتبة contentful للغة APL. كلمات عربية للغة APL تلف حزمة contentful.",
+ "description": "التعامل مع Contentful بأسماء عربية: المصفوفات والأصول وروابطها.",
  "entry": "contentful_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
